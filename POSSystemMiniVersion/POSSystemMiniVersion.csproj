@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Dtos\AuthDto\" />
+    <Folder Include="Dtos\CategoryDto\" />
+    <Folder Include="Dtos\InventoryDto\" />
+    <Folder Include="Dtos\OrderItemDto\" />
+    <Folder Include="Dtos\OrderDto\" />
+    <Folder Include="Dtos\ProductDto\" />
+    <Folder Include="Services\" />
+  </ItemGroup>
+
+</Project>

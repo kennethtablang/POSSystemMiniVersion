@@ -1,0 +1,6 @@
+@POSSystemMiniVersion_HostAddress = http://localhost:5282
+
+GET {{POSSystemMiniVersion_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
